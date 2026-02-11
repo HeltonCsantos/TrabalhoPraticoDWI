@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="icon" type="image/x-icon" href="./img/Logo+saude.png">
+    <title>login Clínica +Saúde</title>
+</head>
+<body>
+    
+    <header class = "barra-topo">
+        <div class = "marca">
+            <img src="./img/Logo+saude.png" alt="icone-marca">
+            <span class="nome-marca">Clínica +Saúde</span>
+        </div>
+    </header>
+
+    <main class="pagina">
+    <section class="cartao-login">
+        <h2 class="titulo">Faça login como administrador</h2>
+
+        <form class="formulario" action="auth.php" method="post"> 
+             
+             <input class="campo" id="email" type="email" name="email" placeholder="E-mail" required>
+     
+             
+             <input class="campo" id="senha" type="password" name="senha" placeholder="Senha" required>
+     
+             <button class="botao-entrar" type="submit">Entrar</button> 
+        </form>
+    </section>
+    </main>
+
+</body>
+</html>
